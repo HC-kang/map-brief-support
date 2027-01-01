@@ -58,7 +58,7 @@
       },
       {
         "question": "Where is my data stored?",
-        "answer": "All data is stored locally on your device. Cloud sync features will be available in future updates."
+        "answer": "Your data is stored on your device. If you turn on iCloud sync in Settings, your settings and projects stay up to date on every device that uses the same iCloud account. Sync is off by default."
       },
       {
         "question": "Can I export or share my map data?",
