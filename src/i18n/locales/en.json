@@ -103,25 +103,24 @@
         "content": "The App collects only minimal information necessary to provide its services.",
         "items": [
           "Location Information: We may collect your current location to provide map features (only with your consent)",
-          "Photos: We access selected photos for the photo marker feature (only with your consent)",
-          "Usage Data: We may collect anonymized usage statistics to improve the app"
+          "Photos: We access selected photos for the photo marker feature (only with your consent)"
         ]
       },
       "storage": {
         "title": "Data Storage",
-        "content": "All map data, drawings, and notes you create are stored locally on your device. The current version does not transmit data to external servers."
+        "content": "The map data, drawings, notes, and attached photos you create are stored on your device. The developer does not receive this data on any server of their own.\n\nIf you turn on iCloud sync in Settings, your projects (drawings, pins, text, and attached photos) and app settings are also stored in your iCloud. Sync is off by default. The developer cannot see the projects and settings stored in your iCloud.\n\nWhen the App shows a map or searches for a place, the map area and the search text are sent to Apple's map service."
       },
       "sharing": {
         "title": "Information Sharing",
-        "content": "The App does not share your personal information with third parties. However, we may provide information as required by law."
+        "content": "The App does not share your personal information with third parties. However, we may provide information as required by law.\n\niCloud and the maps are services of Apple, and Apple's privacy policy applies to the information Apple processes."
       },
       "rights": {
         "title": "Your Rights",
-        "content": "You can delete your data from the app at any time. Deleting the app will also delete all data stored on your device."
+        "content": "You can delete your data from the app at any time. Deleting the app will also delete all data stored on your device.\n\nIf you delete a project while sync is on, its contents in iCloud are deleted as well. Turning sync off or deleting the App does not remove data already stored in iCloud. You can delete the remaining data under iCloud storage management in your device settings."
       },
       "changes": {
         "title": "Policy Changes",
-        "content": "This Privacy Policy may be updated as needed. We will notify you of significant changes through in-app notifications."
+        "content": "This Privacy Policy may be updated as needed. We will notify you of significant changes on this page."
       },
       "contact": {
         "title": "Contact",

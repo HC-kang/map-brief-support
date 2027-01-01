@@ -18,16 +18,18 @@ export function PrivacyPage() {
   ]
 
   return (
-    <LegalTemplate title={t('privacy.title')} lastUpdated="2026-01-01">
+    <LegalTemplate title={t('privacy.title')} lastUpdated="2027-01-01">
       <div className="space-y-8">
         {sections.map(({ key, hasItems, showEmail }) => (
           <section key={key}>
             <Text variant="h3" className="mb-4">
               {t(`privacy.sections.${key}.title`)}
             </Text>
-            <Text color="secondary" className="mb-4">
-              {t(`privacy.sections.${key}.content`)}
-            </Text>
+            {t(`privacy.sections.${key}.content`).split('\n\n').map((paragraph) => (
+              <Text key={paragraph} color="secondary" className="mb-4">
+                {paragraph}
+              </Text>
+            ))}
             {hasItems && (
               <ul className="list-disc list-inside space-y-2 ml-4">
                 {(t(`privacy.sections.${key}.items`, { returnObjects: true }) as string[]).map(
